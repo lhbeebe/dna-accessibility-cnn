@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Data (download separately — see README)
+data/
+*.bw
+*.fa
+*.fas
+*.fasta
+*.fai
+
+# Model checkpoints and generated output
+results/checkpoints/
+*.pt
+*.pth
+
+# IDE
+.idea/
+.vscode/
